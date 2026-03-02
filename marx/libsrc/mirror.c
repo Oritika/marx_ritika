@@ -1,8 +1,9 @@
+
 /* -*- mode: C; mode: fold; -*- */
 /*
     This file is part of MARX
 
-    Copyright (C) 2002-2025 Massachusetts Institute of Technology
+    Copyright (C) 2002-2023 Massachusetts Institute of Technology
 
     This software was developed by the MIT Center for Space Research
     under contract SV1-61010 from the Smithsonian Institution.
@@ -43,23 +44,29 @@
 double Marx_Mirror_Geometric_Area = 1.0;
 
 static int Mirror = -1;
-static int verbose = 0;
 
 int marx_mirror_init (Param_File_Type *pf) /*{{{*/
 {
+  /*fprintf (stderr, "Hello From mirror.c marx_mirror_init. \n");*/
+
    int type;
    char buf[PF_MAX_LINE_LEN];
-
+  
    if (-1 == pf_get_string (pf, "MirrorType", buf, sizeof (buf)))
-     return -1;
-
-   if (-1 == pf_get_integer(pf, "Verbose", &verbose))
      return -1;
 
    if (!strcmp (buf, "HRMA"))
      type = MARX_MIRROR_HRMA;
+   else if (!strcmp (buf, "EA-MIRROR"))
+     type = MARX_MIRROR_EA;
    else if (!strcmp (buf, "FLATFIELD"))
      type = MARX_MIRROR_FFIELD;
+#if MARX_HAS_IXO_SUPPORT
+# ifdef MARX_MIRROR_IXO
+   else if (!strcmp (buf, "IXO"))
+     type = MARX_MIRROR_IXO;
+# endif
+#endif
    else
      {
 	marx_error ("MirrorType %s not supported.", buf);
@@ -68,6 +75,12 @@ int marx_mirror_init (Param_File_Type *pf) /*{{{*/
 
    switch (type)
      {
+      case MARX_MIRROR_EA:
+	if (-1 == _marx_ea_mirror_init (pf))
+  
+	  type = -1;
+	break;
+
       case MARX_MIRROR_HRMA:
 	if (-1 == _marx_hrma_mirror_init (pf))
 	  type = -1;
@@ -77,6 +90,14 @@ int marx_mirror_init (Param_File_Type *pf) /*{{{*/
 	if (-1 == _marx_ff_mirror_init (pf))
 	  type = -1;
 	break;
+#if MARX_HAS_IXO_SUPPORT
+# ifdef MARX_MIRROR_IXO
+      case MARX_MIRROR_IXO:
+	if (-1 == _marx_ixo_mirror_init (pf))
+	  type = -1;
+	break;
+# endif
+#endif
      }
 
    if (type == -1)
@@ -86,8 +107,10 @@ int marx_mirror_init (Param_File_Type *pf) /*{{{*/
 
    Mirror = type;
    return type;
+   {
+    fprintf (stderr, "MARX reflection worked \n");
+   }
 }
-
 /*}}}*/
 
 int marx_mirror_reflect (Marx_Photon_Type *p, int verbose) /*{{{*/
@@ -95,12 +118,23 @@ int marx_mirror_reflect (Marx_Photon_Type *p, int verbose) /*{{{*/
    switch (Mirror)
      {
       case MARX_MIRROR_HRMA:
-	if (verbose > 0) marx_message ("Reflecting from HRMA\n");
+	if (verbose) marx_message ("Reflecting from HRMA\n");
 	return _marx_hrma_mirror_reflect (p);
 
+      case MARX_MIRROR_EA:
+	if (verbose) marx_message ("Reflecting from EA-MIRROR\n");
+	return _marx_ea_mirror_reflect (p);
+
       case MARX_MIRROR_FFIELD:
-	if (verbose > 0) marx_message ("Flat Fielding Rays\n");
+	if (verbose) marx_message ("Flat Fielding Rays\n");
 	return _marx_ff_mirror_reflect (p);
+#if MARX_HAS_IXO_SUPPORT
+# ifdef MARX_MIRROR_IXO
+      case MARX_MIRROR_IXO:
+	if (verbose) marx_message ("Reflecting from IXO\n");
+	return _marx_ixo_mirror_reflect (p);
+# endif
+#endif
      }
 
    marx_error ("Mirror not initialized.");
@@ -108,6 +142,7 @@ int marx_mirror_reflect (Marx_Photon_Type *p, int verbose) /*{{{*/
 }
 
 /*}}}*/
+
 
 int _marx_parse_shutter_string (char *str, unsigned int *bitmap, unsigned int *num_open) /*{{{*/
 {
@@ -132,7 +167,7 @@ int _marx_parse_shutter_string (char *str, unsigned int *bitmap, unsigned int *n
 	  }
 	count++;
      }
-   if (count != 4)
+   if (count != 58)
      {
 	marx_error ("Too many shutters specified in shutter bitmap.");
 	return -1;

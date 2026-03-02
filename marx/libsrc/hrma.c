@@ -2,7 +2,7 @@
 /*
     This file is part of MARX
 
-    Copyright (C) 2002-2025 Massachusetts Institute of Technology
+    Copyright (C) 2002-2023 Massachusetts Institute of Technology
 
     This software was developed by the MIT Center for Space Research
     under contract SV1-61010 from the Smithsonian Institution.
@@ -131,90 +131,1274 @@ static HRMA_Type HRMA_Mirrors [MARX_NUM_MIRRORS] =
 {
      {
 	1,
-	842.2150,		       /* length_p */
-	842.1920,		       /* length_h */
-	-426.5761,		       /* osac_z0_p */
-	481.0146,		       /* osac_z0_h */
-	0.2151,			       /* osac_y0_p */
-	-0.2060,		       /* osac_y0_h */
-	0.1239,			       /* osac_x0_p */
-	-0.1154,		       /* osac_x0_h */
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,			       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
 	0.0,			       /* osac_p_p */
-	-1.7797716637950739e-03,       /* osac_p_h */
-	-8.9333113530131421E+00,       /* osac_k_p */
-	-26.0506034413416841,	       /* osac_k_h */
-	606.86080963697918,	       /* osac_r_p */
-	579.89015840093919,	       /* osac_r_h (rho0) */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h (rho0) */
 	/* These come from table 6 of "Focus and Alignment of AXAF Optics"
 	 * by Gaetz, et. al.
 	 */
 	0.0,			       /* osac_az_p = */
-	2.4194219,		       /* osac_az_h = -tilt_y XRFC */
+	0.0,		       /* osac_az_h = -tilt_y XRFC */
 	0.0,			       /* osac_el_p */
-	4.4454479		       /* osac_el_h = -tilt_z XRCF */
+	0.0		       /* osac_el_h = -tilt_z XRCF */
+     },
+     {
+	2,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
      },
      {
 	3,
-	842.2080,		       /* length_p */
-	842.1970,		       /* length_h */
-	-436.7098,		       /* osac_z0_p */
-	480.9282,		       /* osac_z0_h */
-	0.2437,			       /* osac_y0_p */
-	-0.2345,		       /* osac_y0_h */
-	0.08675,		       /* osac_x0_p */
-	-0.08365,		       /* osac_x0_h */
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
 	0.0,			       /* osac_p_p */
-	-1.1532395834759916E-03,       /* osac_p_h */
-	-5.7939624154424676E+00,       /* osac_k_p */
-	-1.6875942397594130E+01,       /* osac_k_h */
-	4.8846244215611011E+02,	       /* osac_r_p */
-	4.6664379784205374E+02,	       /* osac_r_h */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
 	0.0,			       /* osac_az_p */
-	1.8542174,		       /* osac_az_h */
+	0.0,		       /* osac_az_h */
 	0.0,			       /* osac_el_p */
-	4.9943249		       /* osac_el_h */
+	0.0		       /* osac_el_h */
      },
      {
 	4,
-	842.2080,		       /* length_p */
-	842.2250,		       /* length_h */
-	-440.3572,		       /* osac_z0_p */
-	480.8279,		       /* osac_z0_h */
-	0.2168,			       /* osac_y0_p */
-	-0.2065,		       /* osac_y0_h */
-	0.08634,		       /* osac_x0_p */
-	-0.08386,		       /* osac_x0_h */
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
 	0.0,			       /* osac_p_p */
-	-8.9864417477996457E-04,       /* osac_p_h */
-	-4.5165799273846270E+00,       /* osac_k_p */
-	-1.3150318066441841E+01,       /* osac_k_h */
-	4.3126225933154404E+02,	       /* osac_r_p */
-	4.1191935912458598E+02,	       /* osac_r_h */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
 	0.0,			       /* osac_az_p */
-	1.8468078,		       /* osac_az_h */
+	0.0,		       /* osac_az_h */
 	0.0,			       /* osac_el_p */
-	4.4350269		       /* osac_el_h */
+	0.0		       /* osac_el_h */
+     },
+     {
+	5,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
      },
      {
 	6,
-	842.2090,		       /* length_p */
-	842.2000,		       /* length_h */
-	-445.0821,		       /* osac_z0_p */
-	479.2152,		       /* osac_z0_h */
-	0.2245,			       /* osac_y0_p */
-	-0.2067,		       /* osac_y0_h */
-	0.08625,		       /* osac_x0_p */
-	-0.1096,		       /* osac_x0_h */
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
 	0.0,			       /* osac_p_p */
-	-4.9625995845653374E-04,       /* osac_p_h */
-	-2.4957050467401789E+00,       /* osac_k_p */
-	-7.2620248152618760E+00,       /* osac_k_h */
-	3.2056977725634789E+02,	       /* osac_r_p */
-	3.0609851668776219E+02,	       /* osac_r_h */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
 	0.0,			       /* osac_az_p */
-	2.3720568,		       /* osac_az_h */
+	0.0,		       /* osac_az_h */
 	0.0,			       /* osac_el_p */
-	4.4891913		       /* osac_el_h */
+	0.0		       /* osac_el_h */
+     },
+     {
+	7,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+     {
+	8,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	9,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	10,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	11,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	12,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	13,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	14,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	15,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	16,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	17,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	18,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	19,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	20,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	21,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	22,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	23,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	24,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	25,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	26,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	27,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	28,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	29,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	30,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	31,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	32,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	33,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	34,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	35,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	36,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	37,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	38,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	39,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	40,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	41,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	42,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	43,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	44,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	45,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	46,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	47,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	48,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	49,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	50,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	51,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	52,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	53,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	54,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	55,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	56,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	57,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
+     },
+
+     {
+	58,
+	0.0,		       /* length_p */
+	0.0,		       /* length_h */
+	0.0,		       /* osac_z0_p */
+	0.0,		       /* osac_z0_h */
+	0.0,			       /* osac_y0_p */
+	0.0,		       /* osac_y0_h */
+	0.0,		       /* osac_x0_p */
+	0.0,		       /* osac_x0_h */
+	0.0,			       /* osac_p_p */
+	0.0,       /* osac_p_h */
+	0.0,       /* osac_k_p */
+	0.0,	       /* osac_k_h */
+	0.0,	       /* osac_r_p */
+	0.0,	       /* osac_r_h */
+	0.0,			       /* osac_az_p */
+	0.0,		       /* osac_az_h */
+	0.0,			       /* osac_el_p */
+	0.0		       /* osac_el_h */
      }
 };
 
@@ -226,7 +1410,10 @@ static char *HRMA_Opt_File;
 
 static double HRMA_Vignetting_Factor = 0.9;
 
-double _Marx_HRMA_Cap_Position = 10079.5;
+/*double _Marx_HRMA_Cap_Position = 10079.5;*/
+
+double _Marx_HRMA_Cap_Position = 7502.91;
+/*CAP position changed according to XMM (preliminary) -- Ritika*/
 
 static int Use_Scale_Factors = 1;
 
@@ -246,34 +1433,358 @@ static Param_Table_Type HRMA_Parm_Table [] =
    {"HRMAOptConst",	PF_FILE_TYPE,		&HRMA_Opt_File},
    {"HRMAVig",		PF_REAL_TYPE,		&HRMA_Vignetting_Factor},
    {"HRMA_Cap_X",	PF_REAL_TYPE,		&_Marx_HRMA_Cap_Position},
-   {"Shutters1", 	PF_STRING_TYPE,		&Mirror_Shutters[0]},
-   {"Shutters3", 	PF_STRING_TYPE,		&Mirror_Shutters[1]},
-   {"Shutters4", 	PF_STRING_TYPE,		&Mirror_Shutters[2]},
-   {"Shutters6", 	PF_STRING_TYPE,		&Mirror_Shutters[3]},
+   {"Shutters1",	PF_STRING_TYPE,		&Mirror_Shutters[0]},
+   {"Shutters2",	PF_STRING_TYPE,		&Mirror_Shutters[1]},
+   {"Shutters3",	PF_STRING_TYPE,		&Mirror_Shutters[2]},
+   {"Shutters4",	PF_STRING_TYPE,		&Mirror_Shutters[3]},
+   {"Shutters5",	PF_STRING_TYPE,		&Mirror_Shutters[4]},
+   {"Shutters6",	PF_STRING_TYPE,		&Mirror_Shutters[5]},
+   {"Shutters7",	PF_STRING_TYPE,		&Mirror_Shutters[6]},
+   {"Shutters8",	PF_STRING_TYPE,		&Mirror_Shutters[7]},
+   {"Shutters9",	PF_STRING_TYPE,		&Mirror_Shutters[8]},
+   {"Shutters10",	PF_STRING_TYPE,		&Mirror_Shutters[9]},
+   {"Shutters11",	PF_STRING_TYPE,		&Mirror_Shutters[10]},
+   {"Shutters12",	PF_STRING_TYPE,		&Mirror_Shutters[11]},
+   {"Shutters13",	PF_STRING_TYPE,		&Mirror_Shutters[12]},
+   {"Shutters14",	PF_STRING_TYPE,		&Mirror_Shutters[13]},
+   {"Shutters15",	PF_STRING_TYPE,		&Mirror_Shutters[14]},
+   {"Shutters16",	PF_STRING_TYPE,		&Mirror_Shutters[15]},
+   {"Shutters17",	PF_STRING_TYPE,		&Mirror_Shutters[16]},
+   {"Shutters18",	PF_STRING_TYPE,		&Mirror_Shutters[17]},
+   {"Shutters19",	PF_STRING_TYPE,		&Mirror_Shutters[18]},
+   {"Shutters20",	PF_STRING_TYPE,		&Mirror_Shutters[19]},
+   {"Shutters21",	PF_STRING_TYPE,		&Mirror_Shutters[20]},
+   {"Shutters22",	PF_STRING_TYPE,		&Mirror_Shutters[21]},
+   {"Shutters23",	PF_STRING_TYPE,		&Mirror_Shutters[22]},
+   {"Shutters24",	PF_STRING_TYPE,		&Mirror_Shutters[23]},
+   {"Shutters25",	PF_STRING_TYPE,		&Mirror_Shutters[24]},
+   {"Shutters26",	PF_STRING_TYPE,		&Mirror_Shutters[25]},
+   {"Shutters27",	PF_STRING_TYPE,		&Mirror_Shutters[26]},
+   {"Shutters28",	PF_STRING_TYPE,		&Mirror_Shutters[27]},
+   {"Shutters29",	PF_STRING_TYPE,		&Mirror_Shutters[28]},
+   {"Shutters30",	PF_STRING_TYPE,		&Mirror_Shutters[29]},
+   {"Shutters31",	PF_STRING_TYPE,		&Mirror_Shutters[30]},
+   {"Shutters32",	PF_STRING_TYPE,		&Mirror_Shutters[31]},
+   {"Shutters33",	PF_STRING_TYPE,		&Mirror_Shutters[32]},
+   {"Shutters34",	PF_STRING_TYPE,		&Mirror_Shutters[33]},
+   {"Shutters35",	PF_STRING_TYPE,		&Mirror_Shutters[34]},
+   {"Shutters36",	PF_STRING_TYPE,		&Mirror_Shutters[35]},
+   {"Shutters37",	PF_STRING_TYPE,		&Mirror_Shutters[36]},
+   {"Shutters38",	PF_STRING_TYPE,		&Mirror_Shutters[37]},
+   {"Shutters39",	PF_STRING_TYPE,		&Mirror_Shutters[38]},
+   {"Shutters40",	PF_STRING_TYPE,		&Mirror_Shutters[39]},
+   {"Shutters41",	PF_STRING_TYPE,		&Mirror_Shutters[40]},
+   {"Shutters42",	PF_STRING_TYPE,		&Mirror_Shutters[41]},
+   {"Shutters43",	PF_STRING_TYPE,		&Mirror_Shutters[42]},
+   {"Shutters44",	PF_STRING_TYPE,		&Mirror_Shutters[43]},
+   {"Shutters45",	PF_STRING_TYPE,		&Mirror_Shutters[44]},
+   {"Shutters46",	PF_STRING_TYPE,		&Mirror_Shutters[45]},
+   {"Shutters47",	PF_STRING_TYPE,		&Mirror_Shutters[46]},
+   {"Shutters48",	PF_STRING_TYPE,		&Mirror_Shutters[47]},
+   {"Shutters49",	PF_STRING_TYPE,		&Mirror_Shutters[48]},
+   {"Shutters50",	PF_STRING_TYPE,		&Mirror_Shutters[49]},
+   {"Shutters51",	PF_STRING_TYPE,		&Mirror_Shutters[50]},
+   {"Shutters52",	PF_STRING_TYPE,		&Mirror_Shutters[51]},
+   {"Shutters53",	PF_STRING_TYPE,		&Mirror_Shutters[52]},
+   {"Shutters54",	PF_STRING_TYPE,		&Mirror_Shutters[53]},
+   {"Shutters55",	PF_STRING_TYPE,		&Mirror_Shutters[54]},
+   {"Shutters56",	PF_STRING_TYPE,		&Mirror_Shutters[55]},
+   {"Shutters57",	PF_STRING_TYPE,		&Mirror_Shutters[56]},
+   {"Shutters58",	PF_STRING_TYPE,		&Mirror_Shutters[57]},
    {"HRMA_P1H1_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[0].xoffset},
-   {"HRMA_P3H3_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[1].xoffset},
-   {"HRMA_P4H4_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[2].xoffset},
-   {"HRMA_P6H6_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[3].xoffset},
+   {"HRMA_P2H2_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[1].xoffset},
+   {"HRMA_P3H3_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[2].xoffset},
+   {"HRMA_P4H4_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[3].xoffset},
+   {"HRMA_P5H5_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[4].xoffset},
+   {"HRMA_P6H6_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[5].xoffset},
+   {"HRMA_P7H7_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[6].xoffset},
+   {"HRMA_P8H8_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[7].xoffset},
+   {"HRMA_P9H9_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[8].xoffset},
+   {"HRMA_P10H10_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[9].xoffset},
+   {"HRMA_P11H11_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[10].xoffset},
+   {"HRMA_P12H12_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[11].xoffset},
+   {"HRMA_P13H13_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[12].xoffset},
+   {"HRMA_P14H14_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[13].xoffset},
+   {"HRMA_P15H15_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[14].xoffset},
+   {"HRMA_P16H16_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[15].xoffset},
+   {"HRMA_P17H17_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[16].xoffset},
+   {"HRMA_P18H18_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[17].xoffset},
+   {"HRMA_P19H19_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[18].xoffset},
+   {"HRMA_P20H20_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[19].xoffset},
+   {"HRMA_P21H21_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[20].xoffset},
+   {"HRMA_P22H22_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[21].xoffset},
+   {"HRMA_P23H23_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[22].xoffset},
+   {"HRMA_P24H24_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[23].xoffset},
+   {"HRMA_P25H25_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[24].xoffset},
+   {"HRMA_P26H26_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[25].xoffset},
+   {"HRMA_P27H27_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[26].xoffset},
+   {"HRMA_P28H28_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[27].xoffset},
+   {"HRMA_P29H29_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[28].xoffset},
+   {"HRMA_P30H30_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[29].xoffset},
+   {"HRMA_P31H31_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[30].xoffset},
+   {"HRMA_P32H32_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[31].xoffset},
+   {"HRMA_P33H33_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[32].xoffset},
+   {"HRMA_P34H34_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[33].xoffset},
+   {"HRMA_P35H35_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[34].xoffset},
+   {"HRMA_P36H36_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[35].xoffset},
+   {"HRMA_P37H37_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[36].xoffset},
+   {"HRMA_P38H38_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[37].xoffset},
+   {"HRMA_P39H39_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[38].xoffset},
+   {"HRMA_P40H40_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[39].xoffset},
+   {"HRMA_P41H41_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[40].xoffset},
+   {"HRMA_P42H42_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[41].xoffset},
+   {"HRMA_P43H43_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[42].xoffset},
+   {"HRMA_P44H44_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[43].xoffset},
+   {"HRMA_P45H45_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[44].xoffset},
+   {"HRMA_P46H46_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[45].xoffset},
+   {"HRMA_P47H47_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[46].xoffset},
+   {"HRMA_P48H48_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[47].xoffset},
+   {"HRMA_P49H49_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[48].xoffset},
+   {"HRMA_P50H50_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[49].xoffset},
+   {"HRMA_P51H51_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[50].xoffset},
+   {"HRMA_P52H52_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[51].xoffset},
+   {"HRMA_P53H53_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[52].xoffset},
+   {"HRMA_P54H54_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[53].xoffset},
+   {"HRMA_P55H55_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[54].xoffset},
+   {"HRMA_P56H56_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[55].xoffset},
+   {"HRMA_P57H57_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[56].xoffset},
+   {"HRMA_P58H58_XOffset",PF_REAL_TYPE,		&HRMA_Mirrors[57].xoffset},
    {"P1Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[0].p_blur},
    {"H1Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[0].h_blur},
-   {"P3Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[1].p_blur},
-   {"H3Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[1].h_blur},
-   {"P4Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[2].p_blur},
-   {"H4Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[2].h_blur},
-   {"P6Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[3].p_blur},
-   {"H6Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[3].h_blur},
+   {"P2Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[1].p_blur},
+   {"H2Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[1].h_blur},
+   {"P3Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[2].p_blur},
+   {"H3Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[2].h_blur},
+   {"P4Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[3].p_blur},
+   {"H4Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[3].h_blur},
+   {"P5Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[4].p_blur},
+   {"H5Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[4].h_blur},
+   {"P6Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[5].p_blur},
+   {"H6Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[5].h_blur},
+   {"P7Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[6].p_blur},
+   {"H7Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[6].h_blur},
+   {"P8Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[7].p_blur},
+   {"H8Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[7].h_blur},
+   {"P9Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[8].p_blur},
+   {"H9Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[8].h_blur},
+   {"P10Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[9].p_blur},
+   {"H10Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[9].h_blur},
+   {"P11Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[10].p_blur},
+   {"H11Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[10].h_blur},
+   {"P12Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[11].p_blur},
+   {"H12Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[11].h_blur},
+   {"P13Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[12].p_blur},
+   {"H13Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[12].h_blur},
+   {"P14Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[13].p_blur},
+   {"H14Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[13].h_blur},
+   {"P15Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[14].p_blur},
+   {"H15Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[14].h_blur},
+   {"P16Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[15].p_blur},
+   {"H16Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[15].h_blur},
+   {"P17Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[16].p_blur},
+   {"H17Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[16].h_blur},
+   {"P18Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[17].p_blur},
+   {"H18Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[17].h_blur},
+   {"P19Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[18].p_blur},
+   {"H19Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[18].h_blur},
+   {"P20Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[19].p_blur},
+   {"H20Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[19].h_blur},
+   {"P21Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[20].p_blur},
+   {"H21Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[20].h_blur},
+   {"P22Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[21].p_blur},
+   {"H22Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[21].h_blur},
+   {"P23Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[22].p_blur},
+   {"H23Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[22].h_blur},
+   {"P24Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[23].p_blur},
+   {"H24Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[23].h_blur},
+   {"P25Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[24].p_blur},
+   {"H25Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[24].h_blur},
+   {"P26Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[25].p_blur},
+   {"H26Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[25].h_blur},
+   {"P27Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[26].p_blur},
+   {"H27Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[26].h_blur},
+   {"P28Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[27].p_blur},
+   {"H28Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[27].h_blur},
+   {"P29Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[28].p_blur},
+   {"H29Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[28].h_blur},
+   {"P30Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[29].p_blur},
+   {"H30Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[29].h_blur},
+   {"P31Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[30].p_blur},
+   {"H31Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[30].h_blur},
+   {"P32Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[31].p_blur},
+   {"H32Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[31].h_blur},
+   {"P33Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[32].p_blur},
+   {"H33Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[32].h_blur},
+   {"P34Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[33].p_blur},
+   {"H34Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[33].h_blur},
+   {"P35Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[34].p_blur},
+   {"H35Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[34].h_blur},
+   {"P36Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[35].p_blur},
+   {"H36Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[35].h_blur},
+   {"P37Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[36].p_blur},
+   {"H37Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[36].h_blur},
+   {"P38Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[37].p_blur},
+   {"H38Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[37].h_blur},
+   {"P39Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[38].p_blur},
+   {"H39Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[38].h_blur},
+   {"P40Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[39].p_blur},
+   {"H40Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[39].h_blur},
+   {"P41Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[40].p_blur},
+   {"H41Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[40].h_blur},
+   {"P42Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[41].p_blur},
+   {"H42Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[41].h_blur},
+   {"P43Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[42].p_blur},
+   {"H43Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[42].h_blur},
+   {"P44Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[43].p_blur},
+   {"H44Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[43].h_blur},
+   {"P45Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[44].p_blur},
+   {"H45Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[44].h_blur},
+   {"P46Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[45].p_blur},
+   {"H46Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[45].h_blur},
+   {"P47Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[46].p_blur},
+   {"H47Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[46].h_blur},
+   {"P48Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[47].p_blur},
+   {"H48Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[47].h_blur},
+   {"P49Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[48].p_blur},
+   {"H49Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[48].h_blur},
+   {"P50Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[49].p_blur},
+   {"H50Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[49].h_blur},
+   {"P51Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[50].p_blur},
+   {"H51Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[50].h_blur},
+   {"P52Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[51].p_blur},
+   {"H52Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[51].h_blur},
+   {"P53Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[52].p_blur},
+   {"H53Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[52].h_blur},
+   {"P54Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[53].p_blur},
+   {"H54Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[53].h_blur},
+   {"P55Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[54].p_blur},
+   {"H55Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[54].h_blur},
+   {"P56Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[55].p_blur},
+   {"H56Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[55].h_blur},
+   {"P57Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[56].p_blur},
+   {"H57Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[56].h_blur},
+   {"P58Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[57].p_blur},
+   {"H58Blur",		PF_REAL_TYPE,		&HRMA_Mirrors[57].h_blur},
    {"HRMA_Use_Blur",	PF_BOOLEAN_TYPE,	&Use_Blur_Factors},
    {"HRMA_Use_Scale_Factors",	PF_BOOLEAN_TYPE,	&Use_Scale_Factors},
 #if MARX_HAS_WFOLD
    {"HRMA_Use_WFold",	PF_BOOLEAN_TYPE,	&Use_Wfold_Tables},
-   {"H1ScatFactor", 	PF_REAL_TYPE,		&HRMA_Mirrors[0].h_scat_factor},
-   {"P1ScatFactor", 	PF_REAL_TYPE,		&HRMA_Mirrors[0].p_scat_factor},
-   {"H3ScatFactor", 	PF_REAL_TYPE,		&HRMA_Mirrors[1].h_scat_factor},
-   {"P3ScatFactor", 	PF_REAL_TYPE,		&HRMA_Mirrors[1].p_scat_factor},
-   {"H4ScatFactor", 	PF_REAL_TYPE,		&HRMA_Mirrors[2].h_scat_factor},
-   {"P4ScatFactor", 	PF_REAL_TYPE,		&HRMA_Mirrors[2].p_scat_factor},
-   {"H6ScatFactor", 	PF_REAL_TYPE,		&HRMA_Mirrors[3].h_scat_factor},
-   {"P6ScatFactor", 	PF_REAL_TYPE,		&HRMA_Mirrors[3].p_scat_factor},
+   {"H1ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[0].h_scat_factor},
+   {"P1ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[0].p_scat_factor},
+   {"H2ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[1].h_scat_factor},
+   {"P2ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[1].p_scat_factor},
+   {"H3ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[2].h_scat_factor},
+   {"P3ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[2].p_scat_factor},
+   {"H4ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[3].h_scat_factor},
+   {"P4ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[3].p_scat_factor},
+   {"H5ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[4].h_scat_factor},
+   {"P5ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[4].p_scat_factor},
+   {"H6ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[5].h_scat_factor},
+   {"P6ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[5].p_scat_factor},
+   {"H7ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[6].h_scat_factor},
+   {"P7ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[6].p_scat_factor},
+   {"H8ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[7].h_scat_factor},
+   {"P8ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[7].p_scat_factor},
+   {"H9ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[8].h_scat_factor},
+   {"P9ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[8].p_scat_factor},
+   {"H10ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[9].h_scat_factor},
+   {"P10ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[9].p_scat_factor},
+   {"H11ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[10].h_scat_factor},
+   {"P11ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[10].p_scat_factor},
+   {"H12ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[11].h_scat_factor},
+   {"P12ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[11].p_scat_factor},
+   {"H13ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[12].h_scat_factor},
+   {"P13ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[12].p_scat_factor},
+   {"H14ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[13].h_scat_factor},
+   {"P14ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[13].p_scat_factor},
+   {"H15ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[14].h_scat_factor},
+   {"P15ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[14].p_scat_factor},
+   {"H16ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[15].h_scat_factor},
+   {"P16ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[15].p_scat_factor},
+   {"H17ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[16].h_scat_factor},
+   {"P17ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[16].p_scat_factor},
+   {"H18ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[17].h_scat_factor},
+   {"P18ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[17].p_scat_factor},
+   {"H19ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[18].h_scat_factor},
+   {"P19ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[18].p_scat_factor},
+   {"H20ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[19].h_scat_factor},
+   {"P20ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[19].p_scat_factor},
+   {"H21ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[20].h_scat_factor},
+   {"P21ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[20].p_scat_factor},
+   {"H22ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[21].h_scat_factor},
+   {"P22ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[21].p_scat_factor},
+   {"H23ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[22].h_scat_factor},
+   {"P23ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[22].p_scat_factor},
+   {"H24ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[23].h_scat_factor},
+   {"P24ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[23].p_scat_factor},
+   {"H25ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[24].h_scat_factor},
+   {"P25ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[24].p_scat_factor},
+   {"H26ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[25].h_scat_factor},
+   {"P26ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[25].p_scat_factor},
+   {"H27ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[26].h_scat_factor},
+   {"P27ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[26].p_scat_factor},
+   {"H28ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[27].h_scat_factor},
+   {"P28ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[27].p_scat_factor},
+   {"H29ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[28].h_scat_factor},
+   {"P29ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[28].p_scat_factor},
+   {"H30ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[29].h_scat_factor},
+   {"P30ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[29].p_scat_factor},
+   {"H31ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[30].h_scat_factor},
+   {"P31ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[30].p_scat_factor},
+   {"H32ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[31].h_scat_factor},
+   {"P32ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[31].p_scat_factor},
+   {"H33ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[32].h_scat_factor},
+   {"P33ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[32].p_scat_factor},
+   {"H34ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[33].h_scat_factor},
+   {"P34ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[33].p_scat_factor},
+   {"H35ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[34].h_scat_factor},
+   {"P35ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[34].p_scat_factor},
+   {"H36ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[35].h_scat_factor},
+   {"P36ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[35].p_scat_factor},
+   {"H37ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[36].h_scat_factor},
+   {"P37ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[36].p_scat_factor},
+   {"H38ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[37].h_scat_factor},
+   {"P38ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[37].p_scat_factor},
+   {"H39ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[38].h_scat_factor},
+   {"P39ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[38].p_scat_factor},
+   {"H40ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[39].h_scat_factor},
+   {"P40ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[39].p_scat_factor},
+   {"H41ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[40].h_scat_factor},
+   {"P41ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[40].p_scat_factor},
+   {"H42ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[41].h_scat_factor},
+   {"P42ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[41].p_scat_factor},
+   {"H43ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[42].h_scat_factor},
+   {"P43ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[42].p_scat_factor},
+   {"H44ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[43].h_scat_factor},
+   {"P44ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[43].p_scat_factor},
+   {"H45ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[44].h_scat_factor},
+   {"P45ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[44].p_scat_factor},
+   {"H46ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[45].h_scat_factor},
+   {"P46ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[45].p_scat_factor},
+   {"H47ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[46].h_scat_factor},
+   {"P47ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[46].p_scat_factor},
+   {"H48ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[47].h_scat_factor},
+   {"P48ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[47].p_scat_factor},
+   {"H49ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[48].h_scat_factor},
+   {"P49ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[48].p_scat_factor},
+   {"H50ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[49].h_scat_factor},
+   {"P50ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[49].p_scat_factor},
+   {"H51ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[50].h_scat_factor},
+   {"P51ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[50].p_scat_factor},
+   {"H52ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[51].h_scat_factor},
+   {"P52ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[51].p_scat_factor},
+   {"H53ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[52].h_scat_factor},
+   {"P53ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[52].p_scat_factor},
+   {"H54ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[53].h_scat_factor},
+   {"P54ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[53].p_scat_factor},
+   {"H55ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[54].h_scat_factor},
+   {"P55ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[54].p_scat_factor},
+   {"H56ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[55].h_scat_factor},
+   {"P56ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[55].p_scat_factor},
+   {"H57ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[56].h_scat_factor},
+   {"P57ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[56].p_scat_factor},
+   {"H58ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[57].h_scat_factor},
+   {"P58ScatFactor",		PF_REAL_TYPE,		&HRMA_Mirrors[57].p_scat_factor},
 #endif
    {"HRMA_Ideal",	PF_BOOLEAN_TYPE,	&HRMA_Is_Ideal},
 #if MARX_HRMA_HAS_STRUTS
@@ -316,26 +1827,29 @@ static int get_rdb_value (Marx_RDB_File_Type *rdb, int row,
    return 0;
 }
 
-static int read_hrma_geometry_file (char *file, int verbose)
+static int read_hrma_geometry_file (char *file)
 {
    Marx_RDB_File_Type *rdb;
    HRMA_Type *h, *hmax;
 
-   if (verbose > 1) marx_message ("\t%s\n", file);
+   marx_message ("\t%s\n", file);
 
    if (NULL == (rdb = marx_open_rdb_file (file)))
      return -1;
 
+  marx_message ("File successfully opened\n");
    h = HRMA_Mirrors;
    hmax = HRMA_Mirrors + MARX_NUM_MIRRORS;
 
    while (h < hmax)
      {
 	int r;
-	char mirror[3];
+	char mirror[4];
 
 	/* Parabola */
 	sprintf (mirror, "p%u", h->mirror_number);
+
+  marx_message ("mirror: %s\n", mirror);
 
 	r = marx_rdb_get_row (rdb, "mirror", mirror);
 	if (r == -1)
@@ -609,7 +2123,6 @@ static Marx_WFold_Table_Type *get_fold_table (Param_File_Type *pf, /*{{{*/
    char pname[80];
    char *file, filebuf[PF_MAX_LINE_LEN];
    Marx_WFold_Table_Type *t;
-   int verbose;
 
    sprintf (pname, fmt, id);
    if (-1 == pf_get_file (pf, pname, filebuf, sizeof (filebuf)))
@@ -618,10 +2131,7 @@ static Marx_WFold_Table_Type *get_fold_table (Param_File_Type *pf, /*{{{*/
    if (NULL == (file = marx_make_data_file_name (filebuf)))
      return NULL;
 
-   if (-1 == pf_get_integer(pf, "Verbose", &verbose))
-	   verbose = 0;
-
-   if (verbose > 1) marx_message ("\t%s\n", file);
+   marx_message ("\t%s\n", file);
 
    t = marx_read_wfold_file (file);
 
@@ -652,10 +2162,10 @@ static int get_shell_wfold_tables (Param_File_Type *pf, unsigned int shell) /*{{
 	h->h_wfold_table = NULL;
      }
 
-	 if (NULL == (h->p_wfold_table = get_fold_table(pf, "WFold_P%d_File", id)))
-		 return -1;
+   if (NULL == (h->p_wfold_table = get_fold_table (pf, "WFold_P%d_File", id)))
+     return -1;
 
-	 if (NULL == (h->h_wfold_table = get_fold_table(pf, "WFold_H%d_File", id)))
+   if (NULL == (h->h_wfold_table = get_fold_table (pf, "WFold_H%d_File", id)))
      {
 	marx_free_wfold_table (h->p_wfold_table);
 	h->p_wfold_table = NULL;
@@ -676,14 +2186,9 @@ static int init_hrma_shells (Param_File_Type *pf) /*{{{*/
 
    /* Note: the area_fraction is really the cumulative area fraction. */
 
-   int verbose;
-
-   if (-1 == pf_get_integer(pf, "Verbose", &verbose))
-	   return -1;
-
 #if MARX_HAS_WFOLD
    if (Use_Wfold_Tables)
-     if (verbose >= 1) marx_message ("Reading scattering tables\n");
+     marx_message ("Reading scattering tables\n");
 #endif
 
    total_area = 0.0;
@@ -714,11 +2219,13 @@ static int init_hrma_shells (Param_File_Type *pf) /*{{{*/
 	 * of the conic.  Assume that the maximum off-axis angle of interest
 	 * is 40'.  Use: dr/length=tan(theta)
 	 */
-	h->min_radius -= h->length_p * tan (0.67 * PI/180);
+	h->min_radius -= h->length_p * tan (1.5 * PI/180);
 
+  /*fprintf(stderr, "before reading the shutters");*/
+  
 	if (h->num_open_shutters)
 	  {
-	     total_area += (h->num_open_shutters / 4.0) *
+	     total_area += (h->num_open_shutters / 58.0) *
 	       (h->max_radius - h->min_radius) * (h->max_radius + h->min_radius);
 	  }
 	h->area_fraction = total_area;
@@ -760,7 +2267,7 @@ static void free_optical_constants (void)
    Num_Energies = 0;
 }
 
-static int read_hrma_opt_constants (int verbose)
+static int read_hrma_opt_constants (void)
 {
    unsigned int nread;
    char *file;
@@ -777,10 +2284,9 @@ static int read_hrma_opt_constants (int verbose)
    /* The optical constant file consists of:
     *   energy (KeV), beta, delta
     */
-   if (verbose == 1) marx_message("Reading binary HRMA optical constants\n");
-   if (verbose > 1) marx_message ("Reading binary HRMA optical constants:\n\t%s\n", file);
+   marx_message ("Reading binary HRMA optical constants:\n\t%s\n", file);
 
-   if (-1 == marx_f_read_bdat (file, &nread, 3, &Energies, &Betas, &Deltas))
+   if (-1 == marx_f_read_bdat (file, &nread, 6, &Energies, &Betas, &Deltas))
      {
 	marx_free (file);
 	return -1;
@@ -801,7 +2307,7 @@ static void free_correction_factors (HRMA_Type *h)
    h->num_correction_factors = 0;
 }
 
-static int read_hrma_correction_factors (int verbose)
+static int read_hrma_correction_factors (void)
 {
    char *file;
    char filebuf[32];
@@ -818,7 +2324,7 @@ static int read_hrma_correction_factors (int verbose)
 	if (NULL == (file = marx_make_data_file_name (filebuf)))
 	  return -1;
 
-	if (verbose > 1) marx_message ("\t%s\n", file);
+	marx_message ("\t%s\n", file);
 
 	if (-1 == marx_f_read_bdat (file, &h->num_correction_factors, 2,
 				    &h->correction_energies,
@@ -927,11 +2433,11 @@ static HRMA_Strut_Type Postcolimator_Struts [NUM_POSTCOLIMATOR_STRUTS] =
 
 static int intersects_struts (Marx_Photon_Attr_Type *at, HRMA_Strut_Type *s, unsigned int num)
 {
-   double theta = 30.0*(PI/180.0);
+   double theta = 50.0*(PI/180.0);
    double cos_theta = cos(theta);
    double sin_theta = sin(theta);
    HRMA_Strut_Type *smax = s + num;
-   unsigned int i, num_rotations = 3;
+   unsigned int i, num_rotations = 5;
 
    while (s < smax)
      {
@@ -991,7 +2497,7 @@ static int project_photon_to_hrma (Marx_Photon_Attr_Type *at, /*{{{*/
    while (1)
      {
 	r = JDMrandom ();
-	for (i = 0; i < MARX_NUM_MIRRORS; i++)
+	for (i = 0; i < 58; i++)
 	  {
 	     h = HRMA_Mirrors + i;
 
@@ -1010,7 +2516,7 @@ static int project_photon_to_hrma (Marx_Photon_Attr_Type *at, /*{{{*/
 		  do
 		    {
 		       theta = JDMrandom ();
-		       quad = (unsigned int) (4.0 * theta);   /* 0, 1, 2, 3 */
+		       quad = (unsigned int) (58.0 * theta);   /* 0, 1, 2, 3 */
 		    }
 		  while (0 == (bitmap & (1 << quad)));
 
@@ -1096,11 +2602,12 @@ static void blur_normal (JDMVector_Type *n, double blur, double energy) /*{{{*/
 
 int _marx_hrma_mirror_init (Param_File_Type *p) /*{{{*/
 {
+  fprintf (stderr, "Hello From HRMA 6. \n");
    unsigned int j;
    char *file;
-   int verbose;
-
+  
    if (-1 == pf_get_parameters (p, HRMA_Parm_Table))
+    
      return -1;
 
    if (HRMA_Is_Ideal)
@@ -1109,18 +2616,17 @@ int _marx_hrma_mirror_init (Param_File_Type *p) /*{{{*/
 	Use_Wfold_Tables = 0;
      }
 
-   if (NULL == (file = marx_make_data_file_name (Geometry_File)))
+   if (NULL == (file = marx_make_data_file_name (Geometry_File))) 
      return -1;
+   
 
-   if (-1 == pf_get_integer(p, "Verbose", &verbose))
-	   return -1;
-
-   if (-1 == read_hrma_geometry_file (file, verbose))
-     {
-	marx_free (file);
+   if (-1 == read_hrma_geometry_file (file)) 
+   {
+     
+	marx_free (file);  
 	return -1;
-     }
-   marx_free (file);
+  }
+  marx_free (file);
 
    for (j = 0; j < MARX_NUM_MIRRORS; j++)
      {
@@ -1132,12 +2638,12 @@ int _marx_hrma_mirror_init (Param_File_Type *p) /*{{{*/
 
    if (HRMA_Is_Ideal == 0)
      {
-	if (-1 == read_hrma_opt_constants (verbose))
+	if (-1 == read_hrma_opt_constants ())
 	  return -1;
 
 	if (Use_Scale_Factors)
 	  {
-	     if (-1 == read_hrma_correction_factors (verbose))
+	     if (-1 == read_hrma_correction_factors ())
 	       return -1;
 	  }
      }
@@ -1146,13 +2652,14 @@ int _marx_hrma_mirror_init (Param_File_Type *p) /*{{{*/
      return -1;
 
 #if MARX_HAS_HRMA_PITCH_YAW
-   /* This function needs shell information to be correct.  For that reason
+   /* This function needs shell information to be correct.  For that reason 
     * it must follow init_hrma_shells.
     */
    if (-1 == init_yaw_pitch ())
      return -1;
 #endif
 
+/*fprintf (stderr, "Returning 0 now from HRMA 5. \n");*/
    return 0;
 }
 
