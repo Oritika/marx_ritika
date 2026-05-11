@@ -25,7 +25,7 @@
 #include "marx-feat.h"
 
 #undef MARX_HAS_HRMA_PITCH_YAW
-#define MARX_HAS_HRMA_PITCH_YAW 1
+#define MARX_HAS_HRMA_PITCH_YAW 0
 
 /*{{{ #includes */
 
@@ -1412,7 +1412,7 @@ static double HRMA_Vignetting_Factor = 0.9;
 
 /*double _Marx_HRMA_Cap_Position = 10079.5;*/
 
-double _Marx_HRMA_Cap_Position = 7502.91;
+double _Marx_HRMA_Cap_Position = 7492.9;
 /*CAP position changed according to XMM (preliminary) -- Ritika*/
 
 static int Use_Scale_Factors = 1;
@@ -1421,7 +1421,7 @@ static char *Mirror_Shutters [MARX_NUM_MIRRORS];
 #if MARX_HAS_WFOLD
 static int Use_Wfold_Tables = 0;
 #endif
-static int Use_Blur_Factors = 1;
+static int Use_Blur_Factors = 0;	// ==1 is using blur factor 
 static char *Geometry_File;
 static int HRMA_Is_Ideal = 0;
 
@@ -2219,9 +2219,9 @@ static int init_hrma_shells (Param_File_Type *pf) /*{{{*/
 	 * of the conic.  Assume that the maximum off-axis angle of interest
 	 * is 40'.  Use: dr/length=tan(theta)
 	 */
-	h->min_radius -= h->length_p * tan (1.5 * PI/180);
+	h->min_radius -= h->length_p; // * tan (0.67* PI/180);
 
-  /*fprintf(stderr, "before reading the shutters");*/
+  fprintf(stderr, "off_axis angle (in radians) : %f\n", 0.67* PI/180);
   
 	if (h->num_open_shutters)
 	  {
@@ -2497,7 +2497,7 @@ static int project_photon_to_hrma (Marx_Photon_Attr_Type *at, /*{{{*/
    while (1)
      {
 	r = JDMrandom ();
-	for (i = 0; i < 58; i++)
+	for (i = 0; i < MARX_NUM_MIRRORS; i++)
 	  {
 	     h = HRMA_Mirrors + i;
 
@@ -2712,7 +2712,7 @@ int _marx_hrma_mirror_reflect (Marx_Photon_Type *pt) /*{{{*/
    last_energy = -1.0;
    last_h = NULL;
    for (i = 0; i < n; i++)
-     {
+	{
 	HRMA_Type *h;
 	double energy;
 	int status;
@@ -2780,16 +2780,6 @@ int _marx_hrma_mirror_reflect (Marx_Photon_Type *pt) /*{{{*/
 #endif
 				     h->p_blur,
 				     energy, beta, delta, correction_factor);
-	if (status == -1)
-	  {
-	     at->flags |= PHOTON_UNREFLECTED;
-	     continue;
-	  }
-	if (status == -2)
-	  {
-	     at->flags |= PHOTON_UNREFLECTED;
-	     continue;
-	  }
 
 #if MARX_HAS_HRMA_PITCH_YAW
 	/* The backward transformation is more complicated since the position
@@ -2816,19 +2806,72 @@ int _marx_hrma_mirror_reflect (Marx_Photon_Type *pt) /*{{{*/
 	at->x = JDM3m_vector_mul (h->fwd_matrix_h, at->x);
 #endif
 
-	if (0 != reflect_from_conic (h->conic_a_h, h->conic_b_h, h->conic_c_h,
-				     &at->x, &at->p,
-				     h->conic_xmin_h, h->conic_xmax_h,
-#if MARX_HAS_WFOLD
-				     h->h_wfold_table,
-				     h->h_scat_factor,
+int first_status = status;
+if (status == 0)
+{
+	/* Parabolic succeeded, now try hyperbolic */
+
+	/* Apply coordinate transformations for hyperbola */
+	/* at->x = JDMv_sum(at->x, h->to_osac_h);
+#if MARX_HAS_HRMA_PITCH_YAW
+	at->p = JDM3m_vector_mul(h->fwd_matrix_h, at->p);
+	at->x = JDM3m_vector_mul(h->fwd_matrix_h, at->x);
 #endif
-				     h->h_blur,
-				     energy, beta, delta, correction_factor))
-	  {
-	     at->flags |= PHOTON_UNREFLECTED;
-	     continue;
-	  }
+*/
+	if (0 != reflect_from_conic(h->conic_a_h, h->conic_b_h, h->conic_c_h,
+								&at->x, &at->p,
+								h->conic_xmin_h, h->conic_xmax_h,
+#if MARX_HAS_WFOLD
+								h->h_wfold_table,
+								h->h_scat_factor,
+#endif
+								h->h_blur,
+								energy, beta, delta, correction_factor))
+	{
+		/* Parabolic succeeded but hyperbolic failed */
+		at->flags |= PHOTON_PARABOLIC_ONLY;
+		//continue;
+	}
+	else
+	{
+		/* Both sections succeeded */
+		at->flags |= PHOTON_DOUBLE_REFLECTION;
+	}
+}
+else
+{
+	/* Parabolic failed - attempt hyperbolic anyway to check if it would have worked */
+
+	/* ... save original coordinates ... */
+	JDMVector_Type x_save = at->x;
+	JDMVector_Type p_save = at->p;
+
+	/* Apply coordinate transformations for hyperbola */
+	// at->x = JDMv_sum(at->x, h->to_osac_h);
+#if MARX_HAS_HRMA_PITCH_YAW
+	at->p = JDM3m_vector_mul(h->fwd_matrix_h, at->p);
+	at->x = JDM3m_vector_mul(h->fwd_matrix_h, at->x);
+#endif
+
+	if (0 != reflect_from_conic(h->conic_a_h, h->conic_b_h, h->conic_c_h,
+								&at->x, &at->p,
+								h->conic_xmin_h, h->conic_xmax_h,
+#if MARX_HAS_WFOLD
+								h->h_wfold_table,
+								h->h_scat_factor,
+#endif
+								h->h_blur,
+								energy, beta, delta, correction_factor))
+	{
+		/* both failed */
+		at->flags |= PHOTON_UNREFLECTED;
+		continue;
+	}
+	else
+	{
+		at->flags |= PHOTON_HYPERBOLIC_ONLY;
+	}
+}
 
 #if MARX_HAS_HRMA_PITCH_YAW
 	at->p = JDM3m_vector_mul (h->bwd_matrix_h, at->p);
@@ -2836,6 +2879,7 @@ int _marx_hrma_mirror_reflect (Marx_Photon_Type *pt) /*{{{*/
 #endif
 
 	at->x = JDMv_diff (at->x, h->to_osac_h);
+
 
 #if MARX_HRMA_HAS_STRUTS
 	if (HRMA_Use_Struts
@@ -2846,6 +2890,5 @@ int _marx_hrma_mirror_reflect (Marx_Photon_Type *pt) /*{{{*/
      }
    return 0;
 }
-
 /*}}}*/
 
