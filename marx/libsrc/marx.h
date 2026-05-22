@@ -64,15 +64,18 @@ typedef struct
 					*/
 #define PHOTON_UNDETECTED	0x01
 #define PHOTON_UNREFLECTED	0x02
-#define PHOTON_UNDIFFRACTED	0x04
-#define PHOTON_MISSED_DETECTOR	0x08
-#define PHOTON_MIRROR_VBLOCKED	0x10   /* blocked by vignetting */
-#define PHOTON_DRAKE_BLOCKED	0x20   /* blocked by drake */
-#define PHOTON_GRATING_VBLOCKED	0x40   /* blocked by grating vignetting */
+#define PHOTON_PARABOLIC_ONLY   0x04
+#define PHOTON_HYPERBOLIC_ONLY  0x08
+#define PHOTON_DOUBLE_REFLECTION    0x10
+#define PHOTON_UNDIFFRACTED	0x20
+#define PHOTON_MISSED_DETECTOR	0x40
+#define PHOTON_MIRROR_VBLOCKED	0x80   /* blocked by vignetting */
+#define PHOTON_DRAKE_BLOCKED	0x100   /* blocked by drake */
+#define PHOTON_GRATING_VBLOCKED	0x200   /* blocked by grating vignetting */
 #define BAD_PHOTON_MASK		0xFF
 
-#define PHOTON_DRAKE_REFLECTED	0x100
-#define PHOTON_ACIS_STREAKED	0x200
+#define PHOTON_DRAKE_REFLECTED	0x400
+#define PHOTON_ACIS_STREAKED	0x800
    /* CCD and HRC parameters */
    /* Note: MARX y,z pixels are 0 based. */
    float y_pixel;		       /* photon in-dispersion index (Chip X)*/
@@ -145,60 +148,6 @@ typedef struct
 #define MARX_ORDER2_OK		0x00400000
 #define MARX_ORDER3_OK		0x00800000
 #define MARX_ORDER4_OK		0x01000000
-#define MARX_ORDER5_OK		0x02000000
-#define MARX_ORDER6_OK		0x04000000
-#define MARX_ORDER7_OK		0x08000000
-#define MARX_ORDER8_OK		0x10000000
-#define MARX_ORDER9_OK		0x20000000
-#define MARX_ORDER10_OK		(1UL<<25)
-#define MARX_ORDER11_OK		(1UL<<26)
-#define MARX_ORDER12_OK		(1UL<<27)
-#define MARX_ORDER13_OK		(1UL<<28)
-#define MARX_ORDER14_OK		(1UL<<29)
-#define MARX_ORDER15_OK		(1UL<<30)
-#define MARX_ORDER16_OK		(1UL<<31)
-#define MARX_ORDER17_OK		(1UL<<32)
-#define MARX_ORDER18_OK		(1UL<<33)
-#define MARX_ORDER19_OK		(1UL<<34)
-#define MARX_ORDER20_OK		(1UL<<35)
-#define MARX_ORDER21_OK		(1UL<<36)
-#define MARX_ORDER22_OK		(1UL<<37)
-#define MARX_ORDER23_OK		(1UL<<38)
-#define MARX_ORDER24_OK		(1UL<<39)
-#define MARX_ORDER25_OK		(1UL<<40)
-#define MARX_ORDER26_OK		(1UL<<41)
-#define MARX_ORDER27_OK		(1UL<<42)
-#define MARX_ORDER28_OK		(1UL<<43)
-#define MARX_ORDER29_OK		(1UL<<44)
-#define MARX_ORDER30_OK		(1UL<<45)
-#define MARX_ORDER31_OK		(1UL<<46)
-#define MARX_ORDER32_OK		(1UL<<47)
-#define MARX_ORDER33_OK		(1UL<<48)
-#define MARX_ORDER34_OK		(1UL<<49)
-#define MARX_ORDER35_OK		(1UL<<50)
-#define MARX_ORDER36_OK		(1UL<<51)
-#define MARX_ORDER37_OK		(1UL<<52)
-#define MARX_ORDER38_OK		(1UL<<53)
-#define MARX_ORDER39_OK		(1UL<<54)
-#define MARX_ORDER40_OK		(1UL<<55)
-#define MARX_ORDER41_OK		(1UL<<56)
-#define MARX_ORDER42_OK		(1UL<<57)
-#define MARX_ORDER43_OK		(1UL<<58)
-#define MARX_ORDER44_OK		(1UL<<59)
-#define MARX_ORDER45_OK		(1UL<<60)
-#define MARX_ORDER46_OK		(1UL<<61)
-#define MARX_ORDER47_OK		(1UL<<62)
-#define MARX_ORDER48_OK		(1UL<<63)
-#define MARX_ORDER49_OK		(1UL<<64)
-#define MARX_ORDER50_OK		(1UL<<65)
-#define MARX_ORDER51_OK		(1UL<<66)
-#define MARX_ORDER52_OK		(1UL<<67)
-#define MARX_ORDER53_OK		(1UL<<68)
-#define MARX_ORDER54_OK		(1UL<<69)
-#define MARX_ORDER55_OK		(1UL<<70)
-#define MARX_ORDER56_OK		(1UL<<71)
-#define MARX_ORDER57_OK		(1UL<<72)
-#define MARX_ORDER58_OK		(1UL<<73)
    unsigned int tag_start;	       /* start tag for this group */
 }
 Marx_Photon_Type;

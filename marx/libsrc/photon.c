@@ -2,7 +2,7 @@
 /*
     This file is part of MARX
 
-    Copyright (C) 2002-2025 Massachusetts Institute of Technology
+    Copyright (C) 2002-2023 Massachusetts Institute of Technology
 
     This software was developed by the MIT Center for Space Research
     under contract SV1-61010 from the Smithsonian Institution.
@@ -54,7 +54,8 @@ void marx_prune_photons (Marx_Photon_Type *pt) /*{{{*/
 	int indx = sorted_index[i];
 	at = attr + indx;
 	if (at->flags & BAD_PHOTON_MASK) continue;
-
+  if (at->flags & (PHOTON_UNREFLECTED | PHOTON_UNDIFFRACTED | PHOTON_HYPERBOLIC_ONLY | PHOTON_PARABOLIC_ONLY ))
+    continue;  /* Skip pruning hyperbolic-only photons */
 	energies[new_num_sorted] = at->energy;
 	sorted_index[new_num_sorted] = indx;
 	new_num_sorted++;
