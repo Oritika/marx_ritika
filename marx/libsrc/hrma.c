@@ -1412,7 +1412,7 @@ static double HRMA_Vignetting_Factor = 0.9;
 
 /*double _Marx_HRMA_Cap_Position = 10079.5;*/
 
-double _Marx_HRMA_Cap_Position = 7492.9;
+double _Marx_HRMA_Cap_Position = 7493.2;
 /*CAP position changed according to XMM (preliminary) -- Ritika*/
 
 static int Use_Scale_Factors = 1;
@@ -2219,13 +2219,13 @@ static int init_hrma_shells (Param_File_Type *pf) /*{{{*/
 	 * of the conic.  Assume that the maximum off-axis angle of interest
 	 * is 40'.  Use: dr/length=tan(theta)
 	 */
-	h->min_radius -= h->length_p; // * tan (0.67* PI/180);
+	h->min_radius -= h->length_p * tan (1.5* PI/180);
 
-  fprintf(stderr, "off_axis angle (in radians) : %f\n", 0.67* PI/180);
-  
+  //fprintf(stderr, "off_axis angle (in radians) : %f\n", 1.5* PI/180);
+
 	if (h->num_open_shutters)
 	  {
-	     total_area += (h->num_open_shutters / 58.0) *
+	     total_area += (h->num_open_shutters / 4.0) *
 	       (h->max_radius - h->min_radius) * (h->max_radius + h->min_radius);
 	  }
 	h->area_fraction = total_area;
@@ -2516,7 +2516,7 @@ static int project_photon_to_hrma (Marx_Photon_Attr_Type *at, /*{{{*/
 		  do
 		    {
 		       theta = JDMrandom ();
-		       quad = (unsigned int) (58.0 * theta);   /* 0, 1, 2, 3 */
+		       quad = (unsigned int) (4.0 * theta);   /* 0, 1, 2, 3 */
 		    }
 		  while (0 == (bitmap & (1 << quad)));
 
